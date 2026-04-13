@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+config.json
+data/
+logs/
+outputs/email_brief.md
+outputs/email_actions.json

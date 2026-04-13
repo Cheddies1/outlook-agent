@@ -1,0 +1,52 @@
+{
+  "default_mode": "normal",
+  "normal_scan_days_back": 14,
+  "backlog_scan_days_back": 28,
+  "normal_sent_scan_days_back": 7,
+  "backlog_sent_scan_days_back": 14,
+  "include_sent_context": true,
+  "user_emails": [
+    "eddie@example.com"
+  ],
+  "user_display_names": [
+    "Eddie Johnson"
+  ],
+  "max_messages_per_thread": 8,
+  "max_body_chars_per_message": 1200,
+  "normal_max_threads_per_run": 60,
+  "backlog_max_threads_per_run": 120,
+  "normal_lookback_hours_for_today": 36,
+  "backlog_lookback_hours_for_today": 72,
+  "keyword_list": [
+    "deadline",
+    "customer",
+    "decision",
+    "approve",
+    "blocked",
+    "security",
+    "incident",
+    "contract"
+  ],
+  "newsletter_senders": [],
+  "ignored_subject_prefixes": [
+    "newsletter",
+    "digest",
+    "notification",
+    "weekly roundup"
+  ],
+  "ai_provider": "gemini",
+  "gemini_command": "gemini",
+  "gemini_model": null,
+  "gemini_timeout_seconds": 120,
+  "gemini_batch_size": 12,
+  "gemini_extract_json_array_fallback": true,
+  "use_gemini_stub": false,
+  "outputs_dir": "outputs",
+  "temp_dir": "data/tmp",
+  "state_db_path": "data/state.sqlite",
+  "log_dir": "logs",
+  "log_level": "INFO",
+  "debug_stack_traces": false,
+  "notification_title": "Outlook Triage",
+  "notification_cooldown_minutes": 30
+}
