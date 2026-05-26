@@ -17,6 +17,18 @@ ALLOWED_BUCKETS = {"super_important", "important", "delegate_or_batch", "fyi_noi
 LOGGER = logging.getLogger("outlook_agent")
 
 
+def _get_hidden_subprocess_kwargs() -> dict[str, object]:
+    if os.name != "nt":
+        return {}
+
+    startupinfo = subprocess.STARTUPINFO()
+    startupinfo.dwFlags |= subprocess.STARTF_USESHOWWINDOW
+    return {
+        "creationflags": getattr(subprocess, "CREATE_NO_WINDOW", 0),
+        "startupinfo": startupinfo,
+    }
+
+
 class GeminiRunnerError(RuntimeError):
     pass
 
@@ -103,6 +115,7 @@ class GeminiRunner:
                 encoding="utf-8",
                 timeout=self.config.gemini_timeout_seconds,
                 check=False,
+                **_get_hidden_subprocess_kwargs(),
             )
         except FileNotFoundError as exc:
             raise GeminiInvocationError(

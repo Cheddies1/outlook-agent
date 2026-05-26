@@ -138,10 +138,18 @@ When inbox volume is high (large backlog):
   - what has happened
   - what is moving
   - what might need attention soon
+- Actively surface middle-layer threads into `important` or `delegate_or_batch` when they are not urgent now but still matter for orientation and follow-up.
+- In backlog mode, real human threads involving customers, partners, commercial context, delivery context, or prior back-and-forth should often land in the middle layers rather than being dropped to noise.
+- Threads involving contracts, deals, integrations, partnerships, customer progress, or plausible future escalations should usually be surfaced as:
+  - `important` if Eddie likely needs review soon
+  - `delegate_or_batch` if awareness is useful but direct action is not yet required
+- Do NOT classify real human email threads as noise unless they are clearly irrelevant to Eddie.
 
 However:
 - Do not promote obvious noise
-- Do not surface newsletters or automated messages
+- Marketing domains, newsletters, event invites, webinars, and promotional mail should always be `fyi_noise` unless there is clear direct interaction.
+- System or tool threads should usually default to `delegate_or_batch`, not `important`, unless they show clear strategic, delivery, commercial, or escalation impact.
+- Automated platform mail, no-reply mail, and routine SaaS notifications should stay down unless there is an obvious direct ask or strategic signal.
 - Maintain signal quality
 
 ---

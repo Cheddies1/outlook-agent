@@ -47,6 +47,11 @@ pip install -r requirements.txt
 9. If real Gemini runs are slow, reduce `gemini_batch_size` or increase `gemini_timeout_seconds`.
 10. `ai_provider` currently supports `gemini`.
 11. Triage mode defaults to `default_mode` and currently supports `normal` and `backlog`.
+12. For Windows toast notifications, install BurntToast in Windows PowerShell:
+
+```powershell
+Install-Module -Name BurntToast -Force
+```
 
 ## Run
 
@@ -130,6 +135,7 @@ Each entry includes:
 
 - Counts `super_important` and `important` items.
 - Notifies only if either count is above zero.
+- Uses BurntToast in Windows PowerShell for toast delivery.
 - Uses a cooldown plus message hash to avoid repeating the same toast every run.
 
 Example notification body:
